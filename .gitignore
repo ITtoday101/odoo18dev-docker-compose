@@ -1,0 +1,11 @@
+# Odoo runtime data (ห้ามขึ้น Git)
+data/
+logs/
+
+# Secrets / env
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
